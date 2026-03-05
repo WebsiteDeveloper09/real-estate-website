@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeEstate | World-Class Luxury Properties</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=9">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <nav class="navbar">
+        <div class="container flex-row">
+            <div class="logo">LUXE<span>ESTATE</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#listings">Listings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="animate-fade-up">Discover World-Class Properties</h1>
+
+            <div class="search-bar animate-fade-up" style="animation-delay: 0.3s;">
+                <div class="search-dropdown">
+                    <label>Location</label>
+                    <select>
+                        <option>Malibu, CA</option>
+                        <option>Hamptons, NY</option>
+                        <option>Aspen, CO</option>
+                    </select>
+                </div>
+                <div class="search-divider"></div>
+                <div class="search-dropdown">
+                    <label>Property Type</label>
+                    <select>
+                        <option>Villa</option>
+                        <option>Penthouse</option>
+                        <option>Estate</option>
+                    </select>
+                </div>
+                <div class="search-divider"></div>
+                <div class="search-dropdown">
+                    <label>Price Range</label>
+                    <select>
+                        <option>$5M - $10M</option>
+                        <option>$10M - $25M</option>
+                        <option>$25M+</option>
+                    </select>
+                </div>
+                <button class="search-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor"
+                            d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section id="listings" class="listings-section container">
+        <div class="section-header">
+            <span class="subtitle">Curated Residences</span>
+            <h2>Featured Listings</h2>
+        </div>
+        <div class="listings-grid">
+            <!-- Property 1 -->
+            <div class="property-card">
+                <div class="property-image" id="img-listing-1"></div>
+                <div class="property-info">
+                    <div class="price">$12,500,000</div>
+                    <h3>The Azure Penthouse</h3>
+                    <div class="property-meta">
+                        <span><i class="icon-bed"></i> 5 Beds</span>
+                        <span><i class="icon-bath"></i> 6 Baths</span>
+                    </div>
+                    <button class="view-btn">View Residence</button>
+                </div>
+            </div>
+            <!-- Property 2 -->
+            <div class="property-card">
+                <div class="property-image" id="img-listing-2"></div>
+                <div class="property-info">
+                    <div class="price">$28,000,000</div>
+                    <h3>Sunset Vista Estate</h3>
+                    <div class="property-meta">
+                        <span><i class="icon-bed"></i> 7 Beds</span>
+                        <span><i class="icon-bath"></i> 9 Baths</span>
+                    </div>
+                    <button class="view-btn">View Residence</button>
+                </div>
+            </div>
+            <!-- Property 3 -->
+            <div class="property-card">
+                <div class="property-image" id="img-listing-3"></div>
+                <div class="property-info">
+                    <div class="price">$8,900,000</div>
+                    <h3>Modernist Retreat</h3>
+                    <div class="property-meta">
+                        <span><i class="icon-bed"></i> 4 Beds</span>
+                        <span><i class="icon-bath"></i> 4 Baths</span>
+                    </div>
+                    <button class="view-btn">View Residence</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Agency -->
+    <section id="about" class="about-section container">
+        <div class="about-collage">
+            <div class="collage-img"
+                style="background-image: url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&q=80&w=600');">
+            </div>
+            <div class="collage-img"
+                style="background-image: url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=600');">
+            </div>
+        </div>
+        <div class="about-content">
+            <span class="subtitle">Our Heritage</span>
+            <h2>Defining Excellence in Real Estate</h2>
+            <p>With over two decades of experience in the global luxury market, LuxeEstate provides unparalleled access
+                to the most prestigious properties in the world.</p>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <h4 class="counter" data-target="1">0</h4>
+                    <p>$1B+ Sold</p>
+                </div>
+                <div class="stat-item">
+                    <h4 class="counter" data-target="15">0</h4>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h4 class="counter" data-target="500">0</h4>
+                    <p>VIP Clients</p>
+                </div>
+            </div>
+            <button class="btn-gold" style="margin-top: 40px;">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">The Advantage</span>
+                <h2>Why LuxeEstate?</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <i class="icon-global">🌍</i>
+                    <h3>Global Reach</h3>
+                    <p>Access to an exclusive network of international buyers and sellers.</p>
+                </div>
+                <div class="why-item">
+                    <i class="icon-market">📊</i>
+                    <h3>Market Data</h3>
+                    <p>Real-time insights and advanced analytics for informed decisions.</p>
+                </div>
+                <div class="why-item">
+                    <i class="icon-vip">💎</i>
+                    <h3>VIP Service</h3>
+                    <p>Bespoke concierge services tailored to your unique lifestyle.</p>
+                </div>
+                <div class="why-item">
+                    <i class="icon-trust">🤝</i>
+                    <h3>Deep Trust</h3>
+                    <p>A legacy of discretion and integrity in every transaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section container">
+        <div class="contact-info">
+            <h2>Let's Find Your Dream Home</h2>
+            <p>Reach out to our specialist advisors for a private consultation.</p>
+            <div class="map-preview"></div>
+            <div style="margin-top: 30px;">
+                <p><strong>Phone:</strong> +1 (800) LUXE-ESTATE</p>
+                <p><strong>Email:</strong> concierge@luxeestate.com</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form class="inquiry-form">
+                <div class="form-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Full Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Email Address</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="4" required></textarea>
+                    <label for="message">How can we help you?</label>
+                </div>
+                <button type="submit" class="btn-gold">Schedule Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="background: #051229; color: white; padding: 50px 0; text-align: center;">
+        <p>&copy; 2026 LuxeEstate. All Rights Reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
